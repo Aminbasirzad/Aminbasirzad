@@ -1,24 +1,56 @@
 # Hi, I'm Amin 👋
 
-### 🐍 Python Backend Developer | Django & DRF
+### Python Backend Developer | Django & Django REST Framework
 
-I'm a Python and Django developer passionate about building reliable web applications and REST APIs. I enjoy working on backend systems, database design, and developing practical solutions.
-🛠️ Tech Stack
-Backend
+I'm a Python backend developer passionate about building RESTful APIs, designing databases, and developing practical backend systems.
+
+I enjoy learning software engineering concepts and turning ideas into well-structured applications.
+
+## 🛠️ Tech Stack
+
+**Backend**
 - Python
 - Django
 - Django REST Framework
-- REST APIs
-  
-Databases
+- RESTful API Design
+- JWT Authentication
+
+**Databases**
 - PostgreSQL
 - MongoDB
-Tools
 
+**Tools & Technologies**
 - Git & GitHub
 - Docker & Docker Compose
-🚀 Featured Projects
-📋 TaskFlow — Workspace-Based Task Management API
+- GitHub Actions
+- Swagger / OpenAPI
+
+## 🚀 Featured Projects
+
+### 🛒 ShopFlow — E-commerce REST API
+
+A Django REST Framework backend for an online clothing store.
+
+**Features:**
+- Custom user model and email-based authentication
+- JWT authentication
+- Product and category management
+- Product variants (size, color, and stock)
+- Shopping cart management
+- Order creation and cancellation
+- Stock validation and restoration
+- Role-based permissions
+- Filtering, searching, and pagination
+- PostgreSQL integration
+- Docker & Docker Compose
+- Swagger API documentation
+- 64 automated tests
+- GitHub Actions CI workflow
+
+🔗 [View ShopFlow on GitHub](https://github.com/Aminbasirzad/django-clothing-store)
+
+### 📋 TaskFlow — Workspace-Based Task Management API
+
 A REST API built with Django REST Framework featuring:
 - Workspace and project management
 - Task creation, assignment, and tracking
@@ -27,24 +59,34 @@ A REST API built with Django REST Framework featuring:
 - PostgreSQL integration
 - Docker support
 - Automated tests
-🔗 View TaskFlow on GitHub
-🛒 Shop — Django E-commerce Website
+
+### 🛍️ Shop — Django E-commerce Website
+
 An e-commerce application featuring:
 - User authentication
 - CAPTCHA verification
 - Shopping cart
 - Checkout and order management
 - Mock payment integration
-💼 My Portfolio
-A personal portfolio website showcasing my work and projects.
-🧮 BMI Calculator
-A web application for calculating Body Mass Index (BMI).
-📚 Currently Learning
-- Advanced Django
+
+### 💼 Other Projects
+
+- Personal Portfolio Website
+- BMI Calculator
+
+## 📚 Currently Learning
+
+- Advanced Django & Django REST Framework
 - Backend Architecture
-- REST API Development
+- Database Design & Optimization
 - Software Testing
-🎯 Career Goals
-I'm focused on improving my backend development skills, building real-world projects, and growing as a professional Python developer.
-📫 Contact
+- API Security
+- Deployment & Linux
+
+## 🎯 Career Goals
+
+I'm focused on strengthening my backend development skills, building real-world applications, improving software engineering practices, and growing as a Python backend developer.
+
+## 📫 Contact
+
 - **GitHub:** [@Aminbasirzad](https://github.com/Aminbasirzad)
